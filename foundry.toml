@@ -1,0 +1,43 @@
+[profile.default]
+src = 'contracts'
+out = 'out'
+libs = ["lib", "dependencies"]
+solc_version = '0.8.25'
+evm_version = 'shanghai'
+test = 'test'
+bytecode_hash = "none"
+
+# optimizations
+optimizer = true
+optimizer_runs = 1000
+cbor_metadata = false
+# via_ir = true
+
+[fmt]
+line_length = 100
+tab_width = 2
+bracket_spacing = true
+single_line_statement_blocks = 'preserve'
+sort_imports = true
+int_types = 'long'
+# multiline_func_header = 'params_first'
+quote_style = 'double'
+number_underscores = 'thousands'
+override_spacing = true
+wrap_comments = false
+
+[dependencies]
+forge-std = "1.9.6"
+"@openzeppelin-contracts" = "5.3.0"
+"@openzeppelin-contracts-upgradeable" = "5.3.0"
+
+[soldeer]
+# whether Soldeer manages remappings
+remappings_generate = true
+# whether Soldeer re-generates all remappings when installing, updating or uninstalling deps
+remappings_regenerate = true
+# whether to suffix the remapping with the version requirement string: `name-a.b.c`
+remappings_version = false
+# whether to install sub-dependencies or not. If true this will install the dependencies of dependencies recursively.
+recursive_deps = true
+
