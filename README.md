@@ -1,6 +1,6 @@
-# CashMint: zk-Based Bearer eCash on EVM
+# CashMeOutside: zk-Based Bearer eCash on EVM
 
-CashMint is a peer-to-peer eCash protocol inspired by Cashu but implemented as a trust-minimized smart contract on an EVM chain. Users deposit approved ERC20s into the contract and receive anonymous bearer notes represented by Poseidon commitments. Notes can be transferred off-chain, redeemed for the underlying token, or swapped atomically for fresh notes of the same denomination. Zero-knowledge proofs (Groth16) enforce correct minting, redemption, and swapping while preserving user privacy.
+CashMeOutside is a peer-to-peer eCash protocol inspired by Cashu but implemented as a trust-minimized smart contract on an EVM chain. Users deposit approved ERC20s into the contract and receive anonymous bearer notes represented by Poseidon commitments. Notes can be transferred off-chain, redeemed for the underlying token, or swapped atomically for fresh notes of the same denomination. Zero-knowledge proofs (Groth16) enforce correct minting, redemption, and swapping while preserving user privacy.
 
 ## Highlights
 
